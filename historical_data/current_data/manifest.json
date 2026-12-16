@@ -1,11 +1,11 @@
 {
   "season": "2026-27",
   "prediction_event": 16,
-  "prediction_file": "gw16_predictions_v13.csv",
-  "generated_at": "2026-12-13T03:21:56.065669+00:00",
-  "player_count": 682,
+  "prediction_file": "gw16_predictions_v13_r2.csv",
+  "generated_at": "2026-12-16T01:27:17.800457+00:00",
+  "player_count": 683,
   "schema_version": 1,
-  "artifact_sha256": "a4617495487ca60cdba7edc4bdfd4225c12b868e498e24b099ebee9741e1439e",
+  "artifact_sha256": "1b0158b5b7f1290ee29ab3a1af39879c90b7fc6bc4ebe70a00869877568bbda2",
   "model_provenance": {
     "feature_contract_version": 4,
     "xp_source": "previous_completed_gw_points_mean_v1",
@@ -24,15 +24,15 @@
     },
     "prediction_season": "2026-27",
     "target_schedule_sha256": "3c2b29a1bd2ca77e81423507616fa5560e36ef3ef63105f325a675b856b3a43c",
-    "forecast_stage": "provisional",
-    "history_cutoff_gw": 14,
-    "input_sha256": "ea0f367adaa3183476beaccbc586487dab21fdb82e510ea5ef04a8577d9e4d7a",
+    "forecast_stage": "final",
+    "history_cutoff_gw": 15,
+    "input_sha256": "01d5c6f7f27d2149c2e103e03c25cc7cbb8a971488a7c533ac8cb69cab20195e",
     "input_files": {
-      "players_raw.csv": "586382fc9a38eb44fdf7c6ec62e03034a675420514d8a79f803cceda0d01623b",
-      "teams_current.csv": "996b4833bdf4b6630e92ab133d4d488c845b6f8b760bcc95f66ba83af8a95083",
-      "gameweeks_current.csv": "8e487006743fe1c83fe870866c3c3f0357cf9db04cde014ed3da8e795f561c05",
-      "2026-27/merged_gw.csv": "50e2f9f915515dd1b5dc32764623f870c2cc45caef9e6244a511c865f2479d6c",
-      "2026-27/fixtures.csv": "64f01e357c6c5e3f39733f519919931f07abfc2ecbf4d956e72421029e8dd3b7"
+      "players_raw.csv": "168be8f5f43b23b3d6c38a650c1e44ca3c27326389aa3d4d4fa3deee215b60f3",
+      "teams_current.csv": "710450a45f6ae52aed7f4057aba12d9303f52111fce7a97c566ad40a4149c33f",
+      "gameweeks_current.csv": "959093fb9668af3c76e0408013898ff9ee6f9a0374d4b2436a36336e76f55cb3",
+      "2026-27/merged_gw.csv": "ba8ff4b46c39cc78f38275653411493e9faaf47ca5024f12da20b5e0020bf2ae",
+      "2026-27/fixtures.csv": "75021191fe1d32c90964940fb5621e93b8ddc9ca7b0cb641fae59a1a4b461fbd"
     },
     "code_revision": "sha256:9790e4bf80da98fb4a0940adfd95dd00abae4521bc37fd7dcb8b07b586281ae4"
   }

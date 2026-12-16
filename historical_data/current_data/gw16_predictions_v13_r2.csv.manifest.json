@@ -1,0 +1,39 @@
+{
+  "season": "2026-27",
+  "prediction_event": 16,
+  "prediction_file": "gw16_predictions_v13_r2.csv",
+  "generated_at": "2026-12-16T01:27:17.800457+00:00",
+  "player_count": 683,
+  "schema_version": 1,
+  "artifact_sha256": "1b0158b5b7f1290ee29ab3a1af39879c90b7fc6bc4ebe70a00869877568bbda2",
+  "model_provenance": {
+    "feature_contract_version": 4,
+    "xp_source": "previous_completed_gw_points_mean_v1",
+    "target": "same_fixture_total_points",
+    "validation_state": "validated",
+    "model_sha256": "b5c02560306f7d90acf17ffbff9cfe4f900f212d262ddafe3d17f06e25a37a3a",
+    "sklearn_version": "1.5.2",
+    "validation_report_file": "fpl_model_v4.pkl.validation.json",
+    "validation_report_sha256": "aa382ead55e209964669003f0bc4468d10e7f82fe071ef9c77a5c3fcc07f724b",
+    "model_file": "fpl_model_v4.pkl",
+    "evaluation": {
+      "leakage_safe": true,
+      "production_parity": true,
+      "report_id": "fpl_model_v4.pkl.validation.json",
+      "report_sha256": "aa382ead55e209964669003f0bc4468d10e7f82fe071ef9c77a5c3fcc07f724b"
+    },
+    "prediction_season": "2026-27",
+    "target_schedule_sha256": "3c2b29a1bd2ca77e81423507616fa5560e36ef3ef63105f325a675b856b3a43c",
+    "forecast_stage": "final",
+    "history_cutoff_gw": 15,
+    "input_sha256": "01d5c6f7f27d2149c2e103e03c25cc7cbb8a971488a7c533ac8cb69cab20195e",
+    "input_files": {
+      "players_raw.csv": "168be8f5f43b23b3d6c38a650c1e44ca3c27326389aa3d4d4fa3deee215b60f3",
+      "teams_current.csv": "710450a45f6ae52aed7f4057aba12d9303f52111fce7a97c566ad40a4149c33f",
+      "gameweeks_current.csv": "959093fb9668af3c76e0408013898ff9ee6f9a0374d4b2436a36336e76f55cb3",
+      "2026-27/merged_gw.csv": "ba8ff4b46c39cc78f38275653411493e9faaf47ca5024f12da20b5e0020bf2ae",
+      "2026-27/fixtures.csv": "75021191fe1d32c90964940fb5621e93b8ddc9ca7b0cb641fae59a1a4b461fbd"
+    },
+    "code_revision": "sha256:9790e4bf80da98fb4a0940adfd95dd00abae4521bc37fd7dcb8b07b586281ae4"
+  }
+}
