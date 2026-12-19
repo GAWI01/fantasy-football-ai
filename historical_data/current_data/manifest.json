@@ -1,11 +1,11 @@
 {
   "season": "2026-27",
-  "prediction_event": 16,
-  "prediction_file": "gw16_predictions_v13_r2.csv",
-  "generated_at": "2026-12-16T01:27:17.800457+00:00",
+  "prediction_event": 17,
+  "prediction_file": "gw17_predictions_v13.csv",
+  "generated_at": "2026-12-19T14:45:52.976293+00:00",
   "player_count": 683,
   "schema_version": 1,
-  "artifact_sha256": "1b0158b5b7f1290ee29ab3a1af39879c90b7fc6bc4ebe70a00869877568bbda2",
+  "artifact_sha256": "4c97fcb904547077a98ee97ba61520a313eab00a0dbb113d2704245dc0618d31",
   "model_provenance": {
     "feature_contract_version": 4,
     "xp_source": "previous_completed_gw_points_mean_v1",
@@ -23,16 +23,16 @@
       "report_sha256": "aa382ead55e209964669003f0bc4468d10e7f82fe071ef9c77a5c3fcc07f724b"
     },
     "prediction_season": "2026-27",
-    "target_schedule_sha256": "3c2b29a1bd2ca77e81423507616fa5560e36ef3ef63105f325a675b856b3a43c",
-    "forecast_stage": "final",
+    "target_schedule_sha256": "51825c3594b7bdef94ca76143af5c7d5aa4ae33fddf866d0ae788b2c4b75a556",
+    "forecast_stage": "provisional",
     "history_cutoff_gw": 15,
-    "input_sha256": "01d5c6f7f27d2149c2e103e03c25cc7cbb8a971488a7c533ac8cb69cab20195e",
+    "input_sha256": "73a23b487ec8044ddf9a493e8dda6eb24195e95ac053cd9a253615f608abcb06",
     "input_files": {
-      "players_raw.csv": "168be8f5f43b23b3d6c38a650c1e44ca3c27326389aa3d4d4fa3deee215b60f3",
+      "players_raw.csv": "e506e9ba6b6aaf4f74e6286d5d9b376198b283385e7360e6fe0d54833e056be2",
       "teams_current.csv": "710450a45f6ae52aed7f4057aba12d9303f52111fce7a97c566ad40a4149c33f",
-      "gameweeks_current.csv": "959093fb9668af3c76e0408013898ff9ee6f9a0374d4b2436a36336e76f55cb3",
+      "gameweeks_current.csv": "26a5ab4972d1c277916c0bc026f81d299f8243ea3214584ebfa1aee9f6b58a13",
       "2026-27/merged_gw.csv": "ba8ff4b46c39cc78f38275653411493e9faaf47ca5024f12da20b5e0020bf2ae",
-      "2026-27/fixtures.csv": "75021191fe1d32c90964940fb5621e93b8ddc9ca7b0cb641fae59a1a4b461fbd"
+      "2026-27/fixtures.csv": "7530f0d4f2798be96e3ccd79fc683a51dd19d6fe9bc59a3f2167999cb165e54c"
     },
     "code_revision": "sha256:9790e4bf80da98fb4a0940adfd95dd00abae4521bc37fd7dcb8b07b586281ae4"
   }
