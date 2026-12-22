@@ -10,3 +10,4 @@ season,gameweek,artifact,model_file,validation_state,players,mean_predicted,mean
 2026-27,13,gw13_predictions_v13_r2.csv,fpl_model_v4.pkl,validated,675,1.139,1.347,-0.208,0.956,1.866,0.763,4.6
 2026-27,14,gw14_predictions_v13_r2.csv,fpl_model_v4.pkl,validated,677,1.178,1.352,-0.173,1.068,2.116,0.754,4.9
 2026-27,15,gw15_predictions_v13_r2.csv,fpl_model_v4.pkl,validated,679,1.155,1.361,-0.205,1.126,2.216,0.7,3.6
+2026-27,16,gw16_predictions_v13_r2.csv,fpl_model_v4.pkl,validated,683,1.159,1.348,-0.19,1.043,2.077,0.758,6.6
